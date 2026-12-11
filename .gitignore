@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+.env
+.venv
+env/
+venv/
+.idea
+.DS_Store
+.vscode/
+.pytest_cache/
+media/
+sent_emails/
